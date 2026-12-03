@@ -14,7 +14,7 @@ function getUser() {
 // ======================================
 
 const currentPage = window.location.pathname;
-const isLoginPage = currentPage.endsWith("/login.html");
+const isLoginPage = currentPage.endsWith("login.html");
 const isProtectedPage = document.body.classList.contains("protected-page");
 
 if (isProtectedPage && !getUser()) {
