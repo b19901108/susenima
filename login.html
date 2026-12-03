@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CineHome | Login</title>
+
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/login.css" />
+</head>
+<body>
+  <main class="page">
+
+    <!-- LEFT: LOGIN -->
+    <section class="left">
+      <div class="card">
+        <div class="corners"></div>
+
+        <h1 class="login-brand">CINE<span>HOME</span></h1>
+        <h2 class="welcome">Welcome Back!</h2>
+
+        <form id="loginForm" autocomplete="on">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="Enter your email" required />
+
+          <label for="password">Password</label>
+          <div class="password-wrap">
+            <input type="password" id="password" placeholder="Enter your password" required />
+            <button type="button" class="eye" id="togglePassword" aria-label="Show or hide password">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94"/>
+                <path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19"/>
+                <path d="M14.12 14.12a3 3 0 1 1-4.24-4.24"/>
+                <line x1="1" y1="1" x2="23" y2="23"/>
+              </svg>
+            </button>
+          </div>
+
+          <a href="contact.html" class="forgot">Forgot password?</a>
+
+          <button type="submit" class="main-btn login-btn">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+              <path d="M4 8h16v11a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V8zm-.4-4.2 3.1-.8 1.3 2.6-3.1.8-1.3-2.6zm5.4-1.4 3.1-.8 1.3 2.6-3.1.8L9 2.4zm5.4-1.4 3.1-.8L18.8 3l-3.1.8-1.3-2.4zM3 6.5l16.9-4.3.6 2.3L3.6 8.8 3 6.5z" transform="translate(0 1)"/>
+            </svg>
+            Login <span class="arrow">→</span>
+          </button>
+        </form>
+
+        <div class="social">
+          <a href="index.html" class="social-btn" aria-label="Sign in with Google">
+            <svg viewBox="0 0 48 48" width="22" height="22">
+              <path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.5 5.4 2.6 13.2l7.9 6.1C12.4 13.6 17.7 9.5 24 9.5z"/>
+              <path fill="#4285F4" d="M46.5 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.7c-.6 3-2.3 5.5-4.8 7.2l7.5 5.8c4.4-4.1 7.1-10.1 7.1-17.5z"/>
+              <path fill="#FBBC05" d="M10.5 28.7a14.5 14.5 0 0 1 0-9.4l-7.9-6.1a24 24 0 0 0 0 21.6l7.9-6.1z"/>
+              <path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.5-5.8c-2.1 1.4-4.9 2.3-8.4 2.3-6.3 0-11.6-4.1-13.5-9.8l-7.9 6.1C6.5 42.6 14.6 48 24 48z"/>
+            </svg>
+          </a>
+          <a href="index.html" class="social-btn" aria-label="Sign in with Apple">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="#d9d9d9">
+              <path d="M16.37 12.62c-.03-2.5 2.04-3.7 2.13-3.76-1.16-1.7-2.97-1.93-3.61-1.96-1.54-.16-3 .9-3.78.9-.78 0-1.98-.88-3.26-.85-1.68.02-3.23.98-4.09 2.48-1.75 3.03-.45 7.5 1.25 9.96.83 1.2 1.82 2.55 3.12 2.5 1.25-.05 1.72-.81 3.24-.81 1.51 0 1.94.81 3.26.78 1.35-.02 2.2-1.22 3.02-2.43.95-1.39 1.34-2.74 1.37-2.81-.03-.01-2.62-1-2.65-3.99zM13.9 5.3c.69-.84 1.16-2 1.03-3.16-1 .04-2.2.66-2.92 1.5-.64.74-1.2 1.92-1.05 3.05 1.11.09 2.24-.56 2.94-1.39z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <a href="index.html" class="signup">Sign Up</a>
+    </section>
+
+    <!-- RIGHT: CINEMA SHOWCASE -->
+    <section class="right">
+      <div class="curtain left-curtain"></div>
+      <div class="curtain right-curtain"></div>
+      <div class="seats"></div>
+
+      <div class="glass glass-back"></div>
+      <div class="glass glass-mid"></div>
+
+      <div class="spot-card">
+        <svg viewBox="0 0 220 400" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="lampBody" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#5b5b60"/>
+              <stop offset=".35" stop-color="#26262a"/>
+              <stop offset="1" stop-color="#0b0b0c"/>
+            </linearGradient>
+            <linearGradient id="lampMetal" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#8d8d93"/>
+              <stop offset=".5" stop-color="#3a3a3e"/>
+              <stop offset="1" stop-color="#18181a"/>
+            </linearGradient>
+            <radialGradient id="lens" cx=".35" cy=".4" r=".75">
+              <stop offset="0" stop-color="#ffffff"/>
+              <stop offset=".2" stop-color="#ffc2c8"/>
+              <stop offset=".55" stop-color="#ff2a3a"/>
+              <stop offset="1" stop-color="#6e000e"/>
+            </radialGradient>
+            <linearGradient id="beamGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#ff5060" stop-opacity=".85"/>
+              <stop offset=".6" stop-color="#ff2a3a" stop-opacity=".28"/>
+              <stop offset="1" stop-color="#ff2a3a" stop-opacity=".12"/>
+            </linearGradient>
+            <radialGradient id="reelMetal" cx=".35" cy=".3" r=".9">
+              <stop offset="0" stop-color="#e9a0a6"/>
+              <stop offset=".45" stop-color="#9b3a42"/>
+              <stop offset="1" stop-color="#3a0d12"/>
+            </radialGradient>
+            <radialGradient id="floorGlow" cx=".5" cy=".5" r=".5">
+              <stop offset="0" stop-color="#ff2a3a" stop-opacity=".6"/>
+              <stop offset="1" stop-color="#ff2a3a" stop-opacity="0"/>
+            </radialGradient>
+            <filter id="blur3" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="3"/></filter>
+            <filter id="blur8" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+          </defs>
+
+          <rect x="89" y="0" width="6" height="36" fill="url(#lampMetal)"/>
+          <rect x="80" y="0" width="24" height="9" rx="2" fill="#2b2b2e"/>
+
+          <path d="M58 98 V62 Q58 34 92 34 Q126 34 126 62 V98"
+                fill="none" stroke="#2f2f33" stroke-width="6" stroke-linecap="round"/>
+          <path d="M58 98 V62 Q58 34 92 34" fill="none" stroke="#6d6d73" stroke-width="1.5" stroke-linecap="round"/>
+          <circle cx="58" cy="98" r="6" fill="url(#lampMetal)"/>
+          <circle cx="126" cy="98" r="6" fill="url(#lampMetal)"/>
+
+          <g class="beam-group">
+            <polygon points="98,134 116,152 212,385 52,385" fill="url(#beamGrad)" filter="url(#blur3)"/>
+            <polygon points="104,140 112,148 170,385 90,385" fill="#ffd0d4" opacity=".16" filter="url(#blur3)"/>
+          </g>
+
+          <g transform="rotate(75 92 90)">
+            <rect x="36" y="68" width="16" height="44" rx="5" fill="url(#lampMetal)"/>
+            <rect x="50" y="60" width="82" height="60" rx="6" fill="url(#lampBody)" stroke="#000" stroke-width="1"/>
+            <rect x="58" y="60" width="3" height="60" fill="#000" opacity=".55"/>
+            <rect x="68" y="60" width="3" height="60" fill="#000" opacity=".55"/>
+            <rect x="78" y="60" width="3" height="60" fill="#000" opacity=".55"/>
+            <rect x="88" y="60" width="3" height="60" fill="#000" opacity=".55"/>
+            <rect x="52" y="62" width="78" height="4" rx="2" fill="#fff" opacity=".18"/>
+            <rect x="128" y="52" width="16" height="76" rx="5" fill="url(#lampMetal)" stroke="#000" stroke-width="1"/>
+            <ellipse cx="146" cy="90" rx="16" ry="38" fill="#ff2a3a" opacity=".6" filter="url(#blur8)"/>
+            <ellipse cx="146" cy="90" rx="9" ry="32" fill="url(#lens)"/>
+            <ellipse cx="143" cy="80" rx="2.5" ry="9" fill="#fff" opacity=".75"/>
+            <rect x="138" y="44" width="14" height="8" rx="2" fill="#17171a" stroke="#4a4a50" stroke-width="1"/>
+            <rect x="138" y="128" width="14" height="8" rx="2" fill="#17171a" stroke="#4a4a50" stroke-width="1"/>
+          </g>
+
+          <ellipse cx="130" cy="372" rx="78" ry="18" fill="url(#floorGlow)"/>
+          <ellipse cx="130" cy="372" rx="58" ry="9" fill="#000" opacity=".5" filter="url(#blur3)"/>
+
+          <g transform="translate(130 322) scale(1 .88) rotate(-12)">
+            <circle cx="3" cy="9" r="60" fill="#2a0a0d"/>
+            <circle r="60" fill="url(#reelMetal)" stroke="#d98a92" stroke-width="2"/>
+            <circle r="55" fill="none" stroke="#3a0d12" stroke-width="1.5" opacity=".8"/>
+            <circle r="47" fill="#100506"/>
+            <circle r="47" fill="none" stroke="#e6b3b7" stroke-width="3" stroke-dasharray="2 4" opacity=".55"/>
+            <g fill="#0d0405" stroke="#d98a92" stroke-width="1.6">
+              <circle cx="33" cy="0" r="14"/>
+              <circle cx="16.5" cy="28.6" r="14"/>
+              <circle cx="-16.5" cy="28.6" r="14"/>
+              <circle cx="-33" cy="0" r="14"/>
+              <circle cx="-16.5" cy="-28.6" r="14"/>
+              <circle cx="16.5" cy="-28.6" r="14"/>
+            </g>
+            <circle r="16" fill="url(#lampMetal)" stroke="#d98a92" stroke-width="1.5"/>
+            <circle r="6" fill="#0a0304"/>
+            <circle cx="10" cy="0" r="2" fill="#0a0304"/>
+            <circle cx="-5" cy="8.7" r="2" fill="#0a0304"/>
+            <circle cx="-5" cy="-8.7" r="2" fill="#0a0304"/>
+            <path d="M-50 -26 A56 56 0 0 1 -10 -55" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".45"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="posters">
+        <div class="poster scifi">
+          <img src="https://image.tmdb.org/t/p/w500/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg" alt="Sci-Fi Epic Poster" />
+          <span>SCI-FI<br/><small>EPIC</small></span>
+        </div>
+        <div class="poster noir">
+          <img src="https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg" alt="Noir Thriller Poster" />
+          <span>NOIR<br/><small>THRILLER</small></span>
+        </div>
+        <div class="poster adventure">
+          <img src="https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg" alt="Adventure Classic Poster" />
+          <span>ADVENTURE<br/><small>CLASSIC</small></span>
+        </div>
+        <div class="poster romance">
+          <img src="https://image.tmdb.org/t/p/w500/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg" alt="Romantic Drama Poster" />
+          <span class="script">Romantic Drama</span>
+        </div>
+      </div>
+
+      <div class="dots"><i></i><i class="active"></i><i></i></div>
+    </section>
+
+  </main>
+
+  <script src="js/script.js"></script>
+  <script>
+    const pwd = document.getElementById("password");
+    const toggleBtn = document.getElementById("togglePassword");
+    if (pwd && toggleBtn) {
+      toggleBtn.addEventListener("click", () => {
+        pwd.type = pwd.type === "password" ? "text" : "password";
+      });
+    }
+  </script>
+</body>
+</html>

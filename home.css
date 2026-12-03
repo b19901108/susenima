@@ -1,0 +1,163 @@
+.hero {
+    min-height: 520px;
+    padding: 76px 7%;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(90deg, #090909 5%, rgba(9, 9, 9, 0.85) 45%, transparent),
+        url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=1800')
+        center / cover no-repeat;
+}
+
+.hero-content {
+    max-width: 640px;
+}
+
+.hero h1 {
+    font-size: clamp(34px, 5vw, 62px);
+    line-height: 1.15;
+    font-weight: 900;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: var(--red, #e50914);
+}
+
+.hero p {
+    color: #ccc;
+    line-height: 1.8;
+    max-width: 480px;
+    margin-bottom: 28px;
+}
+
+.movies-section {
+    padding: 70px 5%;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 32px;
+}
+
+.section-heading h2 {
+    font-size: 30px;
+    margin-top: 10px;
+}
+
+.section-heading p {
+    color: var(--muted, #999);
+    font-size: 13px;
+}
+
+.movie-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.movie-card {
+    background: var(--card, #171717);
+    border-radius: 9px;
+    overflow: hidden;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.movie-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 35px #000;
+}
+
+.movie-card img {
+    width: 100%;
+    height: 310px;
+    object-fit: cover;
+    display: block;
+}
+
+.movie-info {
+    padding: 16px;
+}
+
+.movie-info h3 {
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.movie-info p {
+    color: var(--muted, #999);
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.movie-info span {
+    color: var(--red, #e50914);
+    font-size: 12px;
+}
+
+.experience {
+    margin: 0 5% 70px;
+    padding: 60px 7%;
+    background: linear-gradient(100deg, #27090c, #111);
+    border-radius: 10px;
+}
+
+.experience h2 {
+    font-size: 34px;
+    margin: 14px 0;
+}
+
+.experience p {
+    color: #bbb;
+    line-height: 1.8;
+    margin-bottom: 24px;
+    max-width: 550px;
+}
+
+@media (max-width: 1000px) {
+    .movie-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 750px) {
+    .hero {
+        min-height: 440px;
+    }
+}
+
+@media (max-width: 500px) {
+    .hero {
+        padding: 45px 6%;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .movie-grid {
+        gap: 12px;
+    }
+
+    .movie-card img {
+        height: 210px;
+    }
+
+    .movie-info {
+        padding: 12px;
+    }
+
+    .movie-info h3 {
+        font-size: 12px;
+    }
+
+    .section-heading {
+        display: block;
+    }
+
+    .section-heading p {
+        margin-top: 10px;
+    }
+}

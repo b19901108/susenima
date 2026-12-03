@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineHome | Contact</title>
+
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/contact.css">
+</head>
+<body class="protected-page">
+
+    <div class="overlay" id="overlay"></div>
+
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+             <a href="index.html" class="logo">CINE<span>HOME</span></a>
+            <button class="close-menu" id="closeMenu">×</button>
+        </div>
+
+        <p class="menu-label">MAIN MENU</p>
+
+          <nav class="side-nav">
+            <a href="index.html" class="active">🏠 Home</a>
+            <a href="about.html">🎬 About Us</a>
+            <a href="contact.html">✉ Contact Us</a>
+	    <a href="booking.html">🎟 Book Tickets</a>		
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="sidebar-user">
+                <div class="user-icon" id="userAvatar">U</div>
+                <div>
+                    <strong id="sidebarEmail">Visitor</strong>
+                    <small>Logged in</small>
+                </div>
+            </div>
+            <button class="logout-btn" id="logoutBtn">↪ Logout</button>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div class="topbar-left">
+                <button class="menu-btn" id="menuBtn">☰</button>
+                <h2>Contact Us</h2>
+            </div>
+            <span id="welcomeUser">Welcome</span>
+        </header>
+
+        <section class="contact-hero">
+            <span class="tag">GET IN TOUCH</span>
+            <h1>Contact <span>Us</span></h1>
+            <p>Have a question? We would love to hear from you.</p>
+        </section>
+
+        <section class="contact-section">
+
+            <div class="contact-info">
+                <h2>Let's Talk</h2>
+                <p>Contact our team for questions, feedback or assistance.</p>
+
+                <div class="info-item">
+                    <h3>📍 Location</h3>
+                    <p>Addis Ababa, Ethiopia</p>
+                </div>
+
+                <div class="info-item">
+                    <h3>📧 Email</h3>
+                    <p>info@cinehome.com</p>
+                </div>
+
+                <div class="info-item">
+                    <h3>📞 Phone</h3>
+                    <p>+251 900 000 000</p>
+                </div>
+            </div>
+
+            <div class="contact-form">
+                <h2>Send Us A Message</h2>
+
+                <form id="contactForm">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <input type="text" placeholder="Subject" required>
+                    <textarea rows="6" placeholder="Write your message..." required></textarea>
+                    <button type="submit" class="main-btn">Send Message →</button>
+                </form>
+            </div>
+
+        </section>
+
+        <footer>
+            <h2>CINE<span>HOME</span></h2>
+            <p>Where Every Movie Becomes an Experience.</p>
+            <p>© 2026 CineHome. All Rights Reserved.</p>
+        </footer>
+
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

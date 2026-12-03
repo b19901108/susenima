@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineHome | Home</title>
+
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="home.css">
+
+</head>
+<body class="protected-page">
+
+    <div class="overlay" id="overlay"></div>
+
+    <aside class="sidebar" id="sidebar">
+
+        <div class="sidebar-header">
+            <a href="index.html" class="logo">CINE<span>HOME</span></a>
+            <button class="close-menu" id="closeMenu">×</button>
+        </div>
+
+        <p class="menu-label">MAIN MENU</p>
+
+        <nav class="side-nav">
+            <a href="index.html" class="active">🏠 Home</a>
+            <a href="about.html">🎬 About Us</a>
+            <a href="contact.html">✉ Contact Us</a>
+	    <a href="booking.html">🎟 Book Tickets</a>		
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="sidebar-user">
+                <div class="user-icon" id="userAvatar">U</div>
+                <div>
+                    <strong id="sidebarEmail">Visitor</strong>
+                    <small>Logged in</small>
+                </div>
+            </div>
+
+            <button class="logout-btn" id="logoutBtn">
+                ↪ Logout
+            </button>
+        </div>
+
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+
+            <div class="topbar-left">
+                <button class="menu-btn" id="menuBtn">☰</button>
+
+                <div>
+                    <span class="tag">WELCOME TO CINEHOME</span>
+                    <h2>Discover Your Next Movie</h2>
+                </div>
+            </div>
+
+            <div class="top-user">
+                <span id="welcomeUser">Welcome</span>
+                <div class="user-icon">U</div>
+            </div>
+
+        </header>
+
+        <section class="hero">
+            <div class="hero-content">
+
+                <span class="tag">THE ULTIMATE CINEMA EXPERIENCE</span>
+
+                <h1>
+                    EXPERIENCE THE<br>
+                    <span>MAGIC OF CINEMA</span>
+                </h1>
+
+                <p>
+                    Discover amazing movies, unforgettable stories
+                    and the ultimate cinema experience.
+                </p>
+
+                <a href="#movies" class="main-btn">
+                    Explore Movies →
+                </a>
+
+            </div>
+        </section>
+
+        <section class="movies-section" id="movies">
+
+            <div class="section-heading">
+                <div>
+                    <span class="tag">OUR COLLECTION</span>
+                    <h2>Featured Movies</h2>
+                </div>
+                <p>Explore our movie collection.</p>
+            </div>
+
+            <div class="movie-grid">
+
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg"
+                         alt="Dune Part Two">
+                    <div class="movie-info">
+                        <h3>Dune: Part Two</h3>
+                        <p>Sci-Fi | Adventure</p>
+                        <span>2024</span>
+                    </div>
+                </div>
+
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/74xTEgt7R36Fpooo50r9T25onhq.jpg"
+     alt="The Batman">
+                    <div class="movie-info">
+                        <h3>Oppenheimer</h3>
+                        <p>Drama | History</p>
+                        <span>2023</span>
+                    </div>
+                </div>
+
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg"
+                         alt="Interstellar">
+                    <div class="movie-info">
+                        <h3>Interstellar</h3>
+                        <p>Sci-Fi | Drama</p>
+                        <span>2014</span>
+                    </div>
+                </div>
+
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg"
+                         alt="Joker">
+                    <div class="movie-info">
+                        <h3>Joker</h3>
+                        <p>Drama | Thriller</p>
+                        <span>2019</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="experience">
+            <span class="tag">CINEHOME EXPERIENCE</span>
+            <h2>More Than Just A Movie.</h2>
+            <p>
+                Enjoy an incredible cinematic atmosphere,
+                comfortable seating and unforgettable entertainment.
+            </p>
+            <a href="about.html" class="main-btn">Discover More →</a>
+        </section>
+
+        <footer>
+            <h2>CINE<span>HOME</span></h2>
+            <p>Where Every Movie Becomes an Experience.</p>
+            <p>© 2026 CineHome. All Rights Reserved.</p>
+        </footer>
+
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

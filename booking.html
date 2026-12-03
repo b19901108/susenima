@@ -1,0 +1,218 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineHome | Book Seats</title>
+
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/booking.css">
+
+</head>
+
+<body class="protected-page">
+
+    <div class="overlay" id="overlay"></div>
+
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+             <a href="index.html" class="logo">CINE<span>HOME</span></a>
+            <button class="close-menu" id="closeMenu">×</button>
+        </div>
+
+        <p class="menu-label">MAIN MENU</p>
+
+        <nav class="side-nav">
+            <a href="index.html">🏠 Home</a>
+            <a href="about.html">🎬 About Us</a>
+            <a href="contact.html">✉ Contact Us</a>
+            <a href="booking.html" class="active">🎟 Book Tickets</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="sidebar-user">
+                <div class="user-icon" id="userAvatar">U</div>
+                <div>
+                    <strong id="sidebarEmail">Visitor</strong>
+                    <small>Logged in</small>
+                </div>
+            </div>
+
+            <button class="logout-btn" id="logoutBtn">
+                ↪ Logout
+            </button>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div class="topbar-left">
+                <button class="menu-btn" id="menuBtn">☰</button>
+                <div>
+                    <span class="tag">CINEHOME RESERVATION</span>
+                    <h2>Book Your Movie Seat</h2>
+                </div>
+            </div>
+        </header>
+
+        <section class="booking-container">
+
+            <div class="booking-heading">
+                <span class="tag">YOUR CINEMA EXPERIENCE</span>
+                <h1>Book Your <span>Tickets</span></h1>
+                <p>Select your movie, showtime and favorite seats.</p>
+            </div>
+
+            <!-- MOVIE DETAILS -->
+
+            <div class="booking-panel">
+
+                <h2>01. Choose Your Movie</h2>
+
+                <div class="booking-fields">
+
+                    <div class="booking-field">
+                        <label for="movie">Select Movie</label>
+                        <select id="movie">
+                            <option value="Dune: Part Two">Dune: Part Two</option>
+                            <option value="Oppenheimer">Oppenheimer</option>
+                            <option value="Interstellar">Interstellar</option>
+                            <option value="Joker">Joker</option>
+                            <option value="The Batman">The Batman</option>
+                        </select>
+                    </div>
+
+                    <div class="booking-field">
+                        <label for="bookingDate">Select Date</label>
+                        <input type="date" id="bookingDate">
+                    </div>
+
+                    <div class="booking-field">
+                        <label for="showtime">Showtime</label>
+                        <select id="showtime">
+                            <option value="10:00 AM">10:00 AM</option>
+                            <option value="1:00 PM">1:00 PM</option>
+                            <option value="4:00 PM">4:00 PM</option>
+                            <option value="7:00 PM">7:00 PM</option>
+                        </select>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- SEAT SELECTION -->
+
+            <div class="booking-panel">
+
+                <h2>02. Select Your Seats</h2>
+
+                <div class="seat-legend">
+                    <span><i class="seat-sample available"></i> Available</span>
+                    <span><i class="seat-sample selected"></i> Selected</span>
+                    <span><i class="seat-sample occupied"></i> Booked</span>
+                    <span><i class="seat-sample vip"></i> VIP</span>
+                </div>
+
+                <div class="screen-area">
+                    <div class="screen"></div>
+                    <p>SCREEN</p>
+                </div>
+
+                <div class="seat-map" id="seatMap">
+                    <!-- JavaScript creates the seats here -->
+                </div>
+
+                <div class="seat-categories">
+                    <div>
+                        <span class="category-dot regular-dot"></span>
+                        <strong>REGULAR</strong>
+                        <p>Rows A, B and C</p>
+                        <h3>ETB 300</h3>
+                    </div>
+
+                    <div>
+                        <span class="category-dot vip-dot"></span>
+                        <strong>VIP</strong>
+                        <p>Rows D and E</p>
+                        <h3>ETB 600</h3>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- BOOKING SUMMARY -->
+
+            <div class="booking-panel">
+
+                <h2>03. Booking Summary</h2>
+
+                <div class="booking-summary">
+
+                    <div>
+                        <span>Movie</span>
+                        <strong id="summaryMovie">Dune: Part Two</strong>
+                    </div>
+
+                    <div>
+                        <span>Date</span>
+                        <strong id="summaryDate">Not selected</strong>
+                    </div>
+
+                    <div>
+                        <span>Showtime</span>
+                        <strong id="summaryTime">10:00 AM</strong>
+                    </div>
+
+                    <div>
+                        <span>Selected Seats</span>
+                        <strong id="summarySeats">None</strong>
+                    </div>
+
+                    <div>
+                        <span>Number of Seats</span>
+                        <strong id="summaryCount">0</strong>
+                    </div>
+
+                    <div class="total-price">
+                        <span>Total Price</span>
+                        <strong id="totalPrice">ETB 0</strong>
+                    </div>
+
+                </div>
+
+                <div class="customer-fields">
+                    <h3>Customer Information</h3>
+
+                    <label for="customerName">Full Name</label>
+                    <input type="text" id="customerName"
+                           placeholder="Enter your full name">
+
+                    <label for="customerPhone">Phone Number</label>
+                    <input type="tel" id="customerPhone"
+                           placeholder="Enter your phone number">
+
+                    <button class="confirm-booking" id="confirmBooking">
+                        Confirm Booking →
+                    </button>
+                </div>
+
+            </div>
+
+        </section>
+
+        <footer>
+            <h2>CINE<span>HOME</span></h2>
+            <p>Where Every Movie Becomes an Experience.</p>
+            <p>© 2026 CineHome. All Rights Reserved.</p>
+        </footer>
+
+    </main>
+
+    <script src="js/script.js"></script>
+    <script src="js/booking.js"></script>
+
+</body>
+</html>
